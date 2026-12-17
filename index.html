@@ -142,6 +142,17 @@
 </section>
 
 
+<section class="hero teaser" id="overview">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <video class="overview-video" autoplay muted loop playsinline controls preload="auto"
+             poster="./static/images/overview_poster.jpg">
+        <source src="./static/videos/graspmas_overview.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="container is-max-desktop">
 
@@ -179,21 +190,88 @@
   </div>
 </section>
 
-<section class="hero teaser">
-  <div class="hero-body">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-      </div>
-    </div>
-      <div class="columns is-centered has-text-centered">
-        <video id="teaser" autoplay controls muted loop playsinline width="50%" height="100%">
-          <source src="./static/videos/IROS25_0603_VI_i.mp4"
-                  type="video/mp4">
+<section class="section" id="experiments">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Robot Experiments</h2>
+    <p class="has-text-centered exp-intro">
+      Each clip pairs the grasp pose predicted by GraspMAS (left) with its execution by the robot (right).
+    </p>
+
+    <!-- Real-robot experiments. -->
+    <h3 class="title is-4 exp-heading">Real-Robot Experiments</h3>
+
+    <h4 class="title is-5 exp-scene">Single-object scene</h4>
+    <div class="columns is-centered">
+      <div class="column has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/real_single_black_box.mp4" type="video/mp4">
         </video>
-      </div>
-      <div class="content has-text-centered">
+        <p class="exp-caption">&ldquo;Wrap your fingers around the black box&rdquo;</p>
       </div>
     </div>
+
+    <h4 class="title is-5 exp-scene">Cluttered scene</h4>
+    <div class="columns is-centered">
+      <div class="column has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/real_clutter_blue_cube.mp4" type="video/mp4">
+        </video>
+        <p class="exp-caption">&ldquo;Hold the blue cube on the right of the black mug&rdquo;</p>
+      </div>
+    </div>
+    <!--/ Real-robot experiments. -->
+
+    <!-- Simulation experiments. -->
+    <h3 class="title is-4 exp-heading">Simulation Experiments</h3>
+
+    <h4 class="title is-5 exp-scene">Single-object scene</h4>
+    <div class="columns is-multiline is-centered">
+      <div class="column is-half has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/sim_single_fork_mix.mp4" type="video/mp4">
+        </video>
+        <p class="exp-caption">&ldquo;Take the fork to mix&rdquo;</p>
+      </div>
+      <div class="column is-half has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/sim_single_fork_tines.mp4" type="video/mp4">
+        </video>
+        <p class="exp-caption">&ldquo;Grip the fork at its tines&rdquo;</p>
+      </div>
+      <div class="column is-half has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/sim_single_draw.mp4" type="video/mp4">
+        </video>
+        <p class="exp-caption">&ldquo;I need something to draw&rdquo;</p>
+      </div>
+      <div class="column is-half has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/sim_single_wrench_neck.mp4" type="video/mp4">
+        </video>
+        <p class="exp-caption">&ldquo;Pick the wrench at its neck&rdquo;</p>
+      </div>
+    </div>
+
+    <h4 class="title is-5 exp-scene">Cluttered scene</h4>
+    <div class="columns is-multiline is-centered">
+      <div class="column is-half has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/sim_clutter_fruit_scissor.mp4" type="video/mp4">
+        </video>
+        <p class="exp-caption">&ldquo;Lift the fruit farthest from the scissor&rdquo;</p>
+      </div>
+      <div class="column is-half has-text-centered">
+        <video class="exp-video" autoplay muted loop playsinline>
+          <source src="./static/videos/sim_clutter_smallest_cup.mp4" type="video/mp4">
+        </video>
+        <p class="exp-caption">&ldquo;Clutch the smallest cup&rdquo;</p>
+      </div>
+    </div>
+    <!--/ Simulation experiments. -->
+
+    <p class="has-text-centered exp-full-video">
+      <a href="./static/videos/IROS25_0603_VI_i.mp4" target="_blank">Watch the full presentation video</a>
+    </p>
   </div>
 </section>
 
